@@ -1,0 +1,136 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 32px 20px;
+    background: #f1f5f9;
+    color: #334155;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+h1, h2, h3 { line-height: 1.25; color: #0f172a; }
+h2 { margin: 0 0 16px; font-size: 23px; }
+h3 { margin: 0 0 8px; }
+p { margin: 8px 0; }
+.resume-header, .resume-main, .resume-footer {
+    max-width: 1050px;
+    margin: 0 auto 20px;
+}
+.resume-header {
+    background: #164e63;
+    padding: 28px;
+    border-radius: 16px;
+    color: white;
+}
+.resume-header h1 { color: white; font-size: 36px; }
+address { font-style: normal; }
+address ul, #references ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0;
+    list-style: none;
+}
+a { color: #0e7490; }
+.resume-header a { color: white; }
+a[href^="mailto:"] { overflow-wrap: anywhere; }
+a:hover { text-decoration: underline; color: #0891b2; }
+a:focus-visible { outline: 2px solid #06b6d4; outline-offset: 4px; }
+.resume-main {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+.resume-section, .resume-footer {
+    padding: 24px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px #0f172a0d;
+}
+#objective, #experience, #references { grid-column: 1 / -1; }
+.experience-item, .education-item {
+    padding: 18px;
+    margin-top: 14px;
+    background: #ecfeff;
+    border: 1px solid #a5f3fc;
+    border-radius: 12px;
+}
+.resume-footer { text-align: center; }
+@media (max-width: 700px) {
+    body { padding: 16px 12px; }
+    .resume-main { grid-template-columns: 1fr; }
+    .resume-header, .resume-section { padding: 18px; }
+    address ul { flex-direction: column; }
+    .resume-header h1 { font-size: 28px; }
+}
+
+/* Доповнення для лабораторної №4 */
+#reviews { grid-column: 1 / -1; }
+.review-card {
+    margin-top: 12px;
+    padding: 18px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    overflow-wrap: anywhere;
+}
+#storageInfo {
+    text-align: left;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 13px;
+    padding: 16px;
+    background: #f1f5f9;
+    border-radius: 12px;
+    letter-spacing: normal;
+}
+button {
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: #0e7490;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+button:hover { background: #155e75; }
+button:focus-visible { outline: 2px solid #06b6d4; outline-offset: 3px; }
+.theme-button { background: #ffffff; color: #164e63; margin-top: 12px; }
+.theme-button:hover { background: #cffafe; }
+#contactModal {
+    width: min(440px, calc(100% - 32px));
+    max-height: calc(100vh - 32px);
+    padding: 24px;
+    border: 1px solid #cbd5e1;
+    border-radius: 16px;
+    background: white;
+    color: #334155;
+}
+#contactModal::backdrop { background: #0f172a99; }
+#contactForm { display: grid; gap: 12px; }
+#contactForm label { display: grid; gap: 4px; }
+#contactForm input, #contactForm textarea {
+    width: 100%;
+    padding: 10px;
+    font: inherit;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: white;
+    color: #334155;
+}
+#formStatus:empty { display: none; }
+#formStatus { color: #b91c1c; }
+body.dark { background: #0f172a; color: #e2e8f0; color-scheme: dark; }
+body.dark h1, body.dark h2, body.dark h3 { color: #f1f5f9; }
+body.dark .resume-header { background: #164e63; }
+body.dark .resume-section, body.dark .resume-footer,
+body.dark #contactModal { background: #1e293b; border-color: #475569; color: #e2e8f0; }
+body.dark .experience-item, body.dark .education-item,
+body.dark .review-card, body.dark #storageInfo {
+    background: #334155; border-color: #475569;
+}
+body.dark a { color: #67e8f9; }
+body.dark #contactForm input, body.dark #contactForm textarea {
+    background: #0f172a; color: #f1f5f9; border-color: #64748b;
+}
+body.dark #formStatus { color: #fca5a5; }

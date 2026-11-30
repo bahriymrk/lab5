@@ -1,0 +1,198 @@
+- generic [ref=f10e3]:
+  - banner "Global navigation menu" [ref=f10e4]:
+    - generic [ref=f10e5]:
+      - generic [ref=f10e6]:
+        - button "Open menu" [ref=f10e8]
+        - text: Open menu
+        - link "Homepage (g then d)" [ref=f10e11] [cursor=pointer]:
+          - /url: /
+        - generic [aria-hidden] [ref=f10e14]:
+          - generic [ref=f10e15]:
+            - text: Homepage
+            - generic [ref=f10e16]: (g then d)
+          - generic [ref=f10e18]:
+            - generic [ref=f10e19]: gG
+            - text: then
+            - generic [ref=f10e20]: dD
+      - generic [ref=f10e21]:
+        - navigation "Breadcrumbs" [ref=f10e22]:
+          - list [ref=f10e23]:
+            - listitem [ref=f10e24]:
+              - link "bahriymrk" [ref=f10e25] [cursor=pointer]:
+                - /url: /bahriymrk
+            - listitem [ref=f10e26]:
+              - link "lab5" [ref=f10e27] [cursor=pointer]:
+                - /url: /bahriymrk/lab5
+              - button "Switch repository(alt shift r)" [ref=f10e28]
+              - generic [aria-hidden] [ref=f10e31]:
+                - generic [ref=f10e32]:
+                  - text: Switch repository
+                  - generic [ref=f10e33]: (alt shift r)
+                - generic [ref=f10e35]: altAlt shift⇧ rR
+        - button "Open quick search dialog, type / to search" [ref=f10e39]:
+          - generic [ref=f10e40]: Type / to search
+      - generic [ref=f10e46]:
+        - generic [ref=f10e47]:
+          - generic [ref=f10e50]:
+            - generic [ref=f10e51]:
+              - link "Chat with Copilot" [ref=f10e52] [cursor=pointer]:
+                - /url: /copilot
+              - text: Chat with Copilot
+            - button "Open Copilot…" [ref=f10e57]
+          - button "Create new..." [ref=f10e66]
+          - text: Create new...
+          - generic [ref=f10e74]:
+            - link "All issues" [ref=f10e75] [cursor=pointer]:
+              - /url: /issues
+            - text: All issues
+            - link "All pull requests" [ref=f10e79] [cursor=pointer]:
+              - /url: /pulls
+            - text: All pull requests
+            - link "All repositories" [ref=f10e82] [cursor=pointer]:
+              - /url: /repos
+            - text: All repositories
+        - link "You have no unread notifications(g then n)" [ref=f10e85] [cursor=pointer]:
+          - /url: /notifications
+        - generic [aria-hidden] [ref=f10e88]:
+          - generic [ref=f10e89]:
+            - text: You have no unread notifications
+            - generic [ref=f10e90]: (g then n)
+          - generic [ref=f10e92]:
+            - generic [ref=f10e93]: gG
+            - text: then
+            - generic [ref=f10e94]: nN
+        - generic [ref=f10e95]:
+          - button "Open user navigation menu" [ref=f10e96]:
+            - img "User avatar" [ref=f10e97]
+          - text: Open user navigation menu
+    - heading "Repository navigation" [level=2] [ref=f10e98]
+    - navigation "Repository" [ref=f10e99]:
+      - list [ref=f10e100]:
+        - listitem [aria-hidden] [ref=f10e101]
+        - listitem [ref=f10e102]:
+          - link "Code" [ref=f10e103] [cursor=pointer]:
+            - /url: /bahriymrk/lab5
+        - listitem [ref=f10e107]:
+          - link "Issues" [ref=f10e108] [cursor=pointer]:
+            - /url: /bahriymrk/lab5/issues
+        - listitem [ref=f10e113]:
+          - link "Pull requests" [ref=f10e114] [cursor=pointer]:
+            - /url: /bahriymrk/lab5/pulls
+        - listitem [ref=f10e118]:
+          - link "Agents" [ref=f10e119] [cursor=pointer]:
+            - /url: /bahriymrk/lab5/agents?author=bahriymrk
+        - listitem [ref=f10e124]:
+          - link "Actions" [ref=f10e125] [cursor=pointer]:
+            - /url: /bahriymrk/lab5/actions
+        - listitem [ref=f10e129]:
+          - link "Projects" [ref=f10e130] [cursor=pointer]:
+            - /url: /bahriymrk/lab5/projects
+        - listitem [ref=f10e134]:
+          - link "Wiki" [ref=f10e135] [cursor=pointer]:
+            - /url: /bahriymrk/lab5/wiki
+        - listitem [ref=f10e139]:
+          - link "Security and quality" [ref=f10e140] [cursor=pointer]:
+            - /url: /bahriymrk/lab5/security
+        - listitem [ref=f10e144]:
+          - link "Insights" [ref=f10e145] [cursor=pointer]:
+            - /url: /bahriymrk/lab5/pulse
+        - listitem [ref=f10e149]:
+          - link "Settings" [ref=f10e150] [cursor=pointer]:
+            - /url: /bahriymrk/lab5/settings
+      - button "More items" [ref=f10e155]
+  - main [ref=f10e163]:
+    - generic [ref=f10e171]:
+      - generic [ref=f10e173]:
+        - generic [ref=f10e175]:
+          - generic [ref=f10e178]:
+            - img "bahriymrk" [ref=f10e179]
+            - generic "lab5" [ref=f10e180]:
+              - strong [ref=f10e181]:
+                - link "lab5" [ref=f10e182] [cursor=pointer]:
+                  - /url: /bahriymrk/lab5
+            - text: Public
+          - list [ref=f10e184]:
+            - listitem [ref=f10e185]:
+              - button "Cannot fork bahriymrk/lab5" [ref=f10e186]:
+                - generic [ref=f10e191]:
+                  - text: Fork
+                  - generic [aria-hidden] [ref=f10e192]: "0"
+                  - generic [ref=f10e193]: (0)
+              - tooltip [aria-hidden] [ref=f10e194]: Cannot fork bahriymrk/lab5
+            - listitem [ref=f10e195]:
+              - button "You can't star bahriymrk/lab5" [ref=f10e197]:
+                - generic [ref=f10e202]:
+                  - text: Star
+                  - generic [aria-hidden] [ref=f10e203]: "0"
+                  - generic [ref=f10e204]: (0)
+              - tooltip [aria-hidden] [ref=f10e205]: You can't star bahriymrk/lab5
+        - generic [ref=f10e207]:
+          - heading "About" [level=2] [ref=f10e208]
+          - generic [ref=f10e209]: No description, website, or topics provided.
+      - generic [ref=f10e212]:
+        - generic [ref=f10e213]:
+          - generic [ref=f10e221]:
+            - generic [ref=f10e222]:
+              - heading "Start coding with Codespaces" [level=3] [ref=f10e223]
+              - paragraph [ref=f10e224]: Add a README file and start coding in a secure, configurable, and dedicated development environment.
+            - link "Create a codespace" [ref=f10e227] [cursor=pointer]:
+              - /url: /codespaces/new/bahriymrk/lab5?auto_init=1&resume=1
+          - generic [ref=f10e235]:
+            - generic [ref=f10e236]:
+              - heading "Add collaborators to this repository" [level=3] [ref=f10e237]
+              - paragraph [ref=f10e238]: Search for people using their GitHub username or email address.
+            - link "Invite collaborators" [ref=f10e241] [cursor=pointer]:
+              - /url: /bahriymrk/lab5/settings/access
+        - generic [ref=f10e243]:
+          - generic [ref=f10e244]:
+            - heading [level=3] [ref=f10e245]:
+              - strong [ref=f10e246]: Quick setup
+              - text: — if you’ve done this kind of thing before
+            - generic [ref=f10e247]:
+              - link "Set up in GitHub Desktop" [ref=f10e248] [cursor=pointer]:
+                - /url: https://desktop.github.com
+              - strong [ref=f10e254]: or
+              - generic [ref=f10e256]:
+                - list "Clone protocol" [ref=f10e257]:
+                  - listitem [ref=f10e258]:
+                    - button "HTTPS" [pressed] [ref=f10e259]
+                  - listitem [ref=f10e262]:
+                    - button "SSH" [ref=f10e263]
+                - generic [ref=f10e267]:
+                  - textbox "Clone URL" [ref=f10e268]: https://github.com/bahriymrk/lab5.git
+                  - button "Copy URL to clipboard" [ref=f10e269]
+                  - text: Copy URL to clipboard
+            - paragraph [ref=f10e273]:
+              - text: Get started by
+              - link "creating a new file" [ref=f10e274] [cursor=pointer]:
+                - /url: /bahriymrk/lab5/new/main
+              - text: or
+              - link "uploading an existing file" [ref=f10e275] [cursor=pointer]:
+                - /url: /bahriymrk/lab5/upload
+              - text: . We recommend every repository include a
+              - link "README" [ref=f10e276] [cursor=pointer]:
+                - /url: /bahriymrk/lab5/new/main?readme=1
+              - text: ","
+              - link "LICENSE" [ref=f10e277] [cursor=pointer]:
+                - /url: /bahriymrk/lab5/new/main?filename=LICENSE.md
+              - text: ", and"
+              - link ".gitignore" [ref=f10e278] [cursor=pointer]:
+                - /url: /bahriymrk/lab5/new/main?filename=.gitignore
+              - text: .
+          - generic [ref=f10e279]:
+            - generic [ref=f10e280]:
+              - heading "…or create a new repository on the command line" [level=3] [ref=f10e281]
+              - generic [ref=f10e282]:
+                - code [ref=f10e284]: echo "# lab5" >> README.md git init git add README.md git commit -m "first commit" git branch -M main git remote add origin https://github.com/bahriymrk/lab5.git git push -u origin main
+                - button "Copy create commands to clipboard" [ref=f10e285]
+                - text: Copy create commands to clipboard
+            - generic [ref=f10e289]:
+              - heading "…or push an existing repository from the command line" [level=3] [ref=f10e290]
+              - generic [ref=f10e291]:
+                - code [ref=f10e293]: git remote add origin https://github.com/bahriymrk/lab5.git git branch -M main git push -u origin main
+                - button "Copy push commands to clipboard" [ref=f10e294]
+                - text: Copy push commands to clipboard
+        - paragraph [ref=f10e298]:
+          - generic [ref=f10e301]:
+            - strong [ref=f10e302]: ProTip!
+            - text: Use the URL for this page when adding GitHub as a remote.
